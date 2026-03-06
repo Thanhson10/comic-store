@@ -1,0 +1,30 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Review extends Model
+{
+    use HasFactory;
+
+    protected $fillable = ['user_id', 'comic_id', 'rating', 'comment'];
+
+    // Relationships
+    public function user()
+    {
+        return $this->belongsTo(User::class);
+    }
+
+    public function comic()
+    {
+        return $this->belongsTo(Comic::class);
+    }
+
+    // Rating validation
+    public function setRatingAttribute($value)
+    {
+        $this->attributes['rating'] = max(1, min(5, $value));
+    }
+}

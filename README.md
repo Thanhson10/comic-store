@@ -61,7 +61,9 @@ Tạo file môi trường: cp .env.example .env
 
 Generate key: php artisan key:generate
 
-Chạy migration: php artisan migrate (mẫu: bantruyen.sql)
+Chạy migration: php artisan migrate
+
+Hoặc dùng MySQL import file bantruyen.sql
 
 Chạy project: php artisan serve
 

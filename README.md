@@ -65,7 +65,7 @@ Chạy migration: php artisan migrate (mẫu: bantruyen.sql)
 
 Chạy project: php artisan serve
 
-## Author
+## Tác giả
 
 Nguyễn Hùng Thanh Sơn
 
